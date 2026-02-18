@@ -1,0 +1,1 @@
+-- V17: DummyJSON image seed disabled – store is populated via MercadoLibre importer.

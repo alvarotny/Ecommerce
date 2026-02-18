@@ -1,0 +1,8 @@
+package com.ecommerce.platform.product.domain.model;
+
+public enum ProductStatus {
+
+    ACTIVE,
+    INACTIVE,
+    OUT_OF_STOCK
+}

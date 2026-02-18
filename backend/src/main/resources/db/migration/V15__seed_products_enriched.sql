@@ -1,0 +1,1 @@
+-- V15: DummyJSON enrichment seed disabled – store is populated via MercadoLibre importer.

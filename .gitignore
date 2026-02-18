@@ -1,0 +1,18 @@
+# Secretos
+.env
+**/.env
+
+# Java / Backend
+.gradle/
+build/
+target/
+*.class
+
+# React / Frontend
+node_modules/
+dist/
+.env.local
+
+# Otros
+.DS_Store
+*.log
